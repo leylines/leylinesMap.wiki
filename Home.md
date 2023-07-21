@@ -12,6 +12,9 @@
 
 `gdal_retile.py -v -r bilinear -levels 4 -ps 2048 2048 -co "TILED=YES" -co "COMPRESS=JPEG" -targetDir bmpyramid Piri-Reis-1513A_cut_modifiziert.tif`
 
+## Merge
+
+`gdal_merge.py -o erdmannli_ortho.tif swissimage-dop10_2021_266*.tif`
 
 # POIs
 

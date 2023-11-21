@@ -42,6 +42,7 @@ Object Types
 |14|Temple|
 |15|Military|
 |16|Scientific|
+|17|Obelisk|
 
 Object Subtypes
 

@@ -13,7 +13,6 @@ CREATE TABLE leylines.lines (
 	geom public.geometry(LineStringZ,4326)
 );
 
-
 ALTER TABLE leylines.lines OWNER TO postgres;
 
 --
@@ -26,7 +25,6 @@ CREATE SEQUENCE leylines.lines_id_seq
     NO MINVALUE
     NO MAXVALUE
     CACHE 1;
-
 
 ALTER TABLE leylines.lines_id_seq OWNER TO postgres;
 
@@ -48,7 +46,6 @@ ALTER TABLE ONLY leylines.lines ALTER COLUMN id SET DEFAULT nextval('leylines.li
 
 SELECT pg_catalog.setval('leylines.lines_id_seq', 6, true);
 
-
 --
 -- Name: lines lines_pkey; Type: CONSTRAINT; Schema: leylines; Owner: postgres
 --
@@ -61,7 +58,6 @@ ALTER TABLE ONLY leylines.lines
 --
 
 CREATE INDEX sidx_lines_geom ON leylines.lines USING gist (geom);
-
 
 --
 -- Name: TABLE lines; Type: ACL; Schema: leylines; Owner: postgres

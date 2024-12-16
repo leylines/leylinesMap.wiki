@@ -1,6 +1,6 @@
 Create Lines-Table:
 
-```
+```sql
 CREATE TABLE leylines.lines (
     id integer NOT NULL,
     "group" text,

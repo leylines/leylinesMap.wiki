@@ -1,6 +1,6 @@
 Create Lines-Table:
 
-`
+```
 CREATE TABLE leylines.lines (
     id integer NOT NULL,
     "group" text,
@@ -68,4 +68,4 @@ CREATE INDEX sidx_lines_geom ON leylines.lines USING gist (geom);
 --
 
 GRANT SELECT ON TABLE leylines.lines TO PUBLIC;
-`
+```

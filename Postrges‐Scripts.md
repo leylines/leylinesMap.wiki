@@ -1,6 +1,7 @@
 Create Lines-Table:
 
-`CREATE TABLE leylines.lines (
+`
+CREATE TABLE leylines.lines (
     id integer NOT NULL,
     "group" text,
 	name text,
@@ -66,4 +67,5 @@ CREATE INDEX sidx_lines_geom ON leylines.lines USING gist (geom);
 -- Name: TABLE lines; Type: ACL; Schema: leylines; Owner: postgres
 --
 
-GRANT SELECT ON TABLE leylines.lines TO PUBLIC;`
+GRANT SELECT ON TABLE leylines.lines TO PUBLIC;
+`

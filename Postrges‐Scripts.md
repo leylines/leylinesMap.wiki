@@ -4,13 +4,13 @@ Create Lines-Table:
 CREATE TABLE leylines.lines (
     id integer NOT NULL,
     "group" text,
-	name text,
+    name text,
     description text,
     image text,
-	video text,
-	links text,
-	data_owner text,
-	geom public.geometry(LineStringZ,4326)
+    video text,
+    links text,
+    data_owner text,
+    geom public.geometry(LineStringZ,4326)
 );
 
 ALTER TABLE leylines.lines OWNER TO postgres;

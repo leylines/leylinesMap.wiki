@@ -1,4 +1,4 @@
-Create Lines-Table:
+# Create Lines-Table
 
 ```sql
 CREATE TABLE leylines.lines (

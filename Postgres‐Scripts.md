@@ -71,5 +71,5 @@ GRANT SELECT ON TABLE leylines.lines TO PUBLIC;
 Source: https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/
 
 ```
-ogr2ogr -f "PostgreSQL" -t_srs "EPSG:4326" PG:"host=127.0.0.1 user=postgres dbname=leylines password=postgres schemas=public" ne_10m_admin_0_countries.shp -nln countries -nlt PROMOTE_TO_MULTI -sql 'select name_en as name from ne_10m_admin_0_countries' -lco GEOMETRY_NAME=geom -lco FID=id
+ogr2ogr -f "PostgreSQL" -t_srs "EPSG:4326" PG:"host=127.0.0.1 user=****** dbname=leylines password=****** schemas=public" ne_10m_admin_0_countries.shp -nln countries -nlt PROMOTE_TO_MULTI -sql 'select name_en as name from ne_10m_admin_0_countries' -lco GEOMETRY_NAME=geom -lco FID=id
 ```

@@ -4,11 +4,12 @@
 
 * heilige Plätze
 * heilige Berge
-* Heilige Seen
+* heilige Seen
 
 ### Menschlich
 
 * Alte Ruinen und Stätten (Giza, Angkor Wat etc.)
+* alte Strassen und Verbindungen
 
 ## Qualifizierung
 

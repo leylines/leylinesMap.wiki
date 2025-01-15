@@ -1,10 +1,10 @@
-## Quellen
+## Plätze und Linien
 
 ### Natürlich
 
-* Heilige Plätze / heilige Berge / Heilige Seen
-* Alte Mythen und Legenden
-* Mündliche/schriftliche Überlieferung der Ureinwohner
+* heilige Plätze
+* heilige Berge
+* Heilige Seen
 
 ### Menschlich
 
@@ -18,8 +18,10 @@
 
 ## Quellen
 
-* Alte Karten
-* Alte Bücher
+* Alte Mythen und Legenden
+* Mündliche/schriftliche Überlieferung der Ureinwohner
+* (Alte) Karten
+* (Alte) Bücher
 * Namen
 * Neue Forschungen
 * Messungen

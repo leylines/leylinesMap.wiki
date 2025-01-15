@@ -8,7 +8,7 @@
 
 ### Menschlich
 
-* Alte Ruinen und Stätten (Giza, Angkor What etc.)
+* Alte Ruinen und Stätten (Giza, Angkor Wat etc.)
 
 ## Qualifizierung
 

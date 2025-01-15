@@ -27,6 +27,6 @@
 * Neue Forschungen
 * Messungen
 
-Statt von gross zu klein => von klein zu gross
+## Erkenntnisse
 
-
+von klein zu gross statt von gross zu klein 

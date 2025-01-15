@@ -29,4 +29,4 @@
 
 ## Erkenntnisse
 
-von klein zu gross statt von gross zu klein 
+* von klein zu gross statt von gross zu klein 

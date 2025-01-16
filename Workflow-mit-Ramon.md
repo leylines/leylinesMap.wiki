@@ -7,7 +7,7 @@
 |------------------|--------|------------|
 |POIs              |progress|            |
 |RAMAR             |progress|            |
-|megalithic.co.uk  |done.   |Andy Burnham|
+|megalithic.co.uk  |done    |Andy Burnham|
 |sacredsites.com   |done    |Martin Gray |
 |interfaithMary.org|done    |Ella Rozett |
 

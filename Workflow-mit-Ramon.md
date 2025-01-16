@@ -85,7 +85,7 @@
 * Tempelritter / Freimaurer / Illuminaten / Rosenkreuzer
 * Karten
 * Bücher
-* Namen
+* Ortsnamen
 
 ## neue Quellen
 

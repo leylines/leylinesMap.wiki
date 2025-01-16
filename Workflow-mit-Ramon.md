@@ -6,7 +6,7 @@
 
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
-|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
@@ -16,7 +16,7 @@
 ### Heilige Berge
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
-|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
@@ -25,7 +25,7 @@
 
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
-|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
@@ -34,7 +34,7 @@
 
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
-|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
@@ -56,6 +56,7 @@
 |Pole-Grids        |![100%](https://progress-bar.xyz/100)|Mario Buildreps|
 |Atomic-Grid       |![0%](https://progress-bar.xyz/0)    |Bruce Cathie   |
 |Dragon-Grid       |![0%](https://progress-bar.xyz/0)    |Rory Duff      |
+|Great Circles     |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 
 (*) Heavens-Mirror in the (m)UVG-Grid Section
 
@@ -63,9 +64,9 @@
 
 | Karte            | Status                              | Quellen        |
 |------------------|-------------------------------------|----------------|
-|GB                |![80%](https://progress-bar.xyz/80   |leyhunters.co.uk|
-|Cornwall          |![80%](https://progress-bar.xyz/80   |Paldon Jenkins  |
-|Möller            |![80%](https://progress-bar.xyz/80   |Jens M. Möller  |
+|GB                |![80%](https://progress-bar.xyz/80)  |leyhunters.co.uk|
+|Cornwall          |![80%](https://progress-bar.xyz/80)  |Paldon Jenkins  |
+|Möller            |![80%](https://progress-bar.xyz/80)  |Jens M. Möller  |
 
 
 # Qualifizierung

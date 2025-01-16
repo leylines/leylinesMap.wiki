@@ -1,8 +1,15 @@
-## Plätze und Linien
+# Plätze und Linien
 
-### Natürlich
+## Natürlich
 
-* heilige Plätze
+### Heilige Plätze / Kultplätze / Pilgerorte
+|Karte|Status|Quellen|
+|-----|------|-------|
+|POIs |progress||
+|RAMAR|progress||
+|sacredsites.com|done|Martin Gray|
+|interfaithMary|done|Ella Rozett|
+
 * heilige Berge
 * heilige Seen
 

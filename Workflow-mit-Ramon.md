@@ -1,11 +1,13 @@
-# Plätze und Linien
+# Plätze und Leylines
 
 ## Natürlich
 
 ### Heilige Plätze / Kultplätze / Pilgerorte
+
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
@@ -15,24 +17,37 @@
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
 ### Heilige Seen
+
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|Sites             |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
 ## Künstlich
 
-|Karte|Status|Quellen|
-|-----|------|-------|
-|POIs |progress||
-|RAMAR|progress||
-|megalithic.co.uk|done|Andy Burnham|
-|sacredsites.com|done|Martin Gray|
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|Sites             |                                     |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
+|sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
+
+## Leylines
+
+### Global
+
+
+
+
+
 
 * Alte Ruinen und Stätten
 * alte Strassen und Verbindungen

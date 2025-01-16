@@ -3,12 +3,13 @@
 ## Natürlich
 
 ### Heilige Plätze / Kultplätze / Pilgerorte
-| Karte            | Status | Quellen   |
-|------------------|--------|-----------|
-|POIs              |progress|           |
-|RAMAR             |progress|           |
-|sacredsites.com   |done    |Martin Gray|
-|interfaithMary.org|done    |Ella Rozett|
+| Karte            | Status | Quellen    |
+|------------------|--------|------------|
+|POIs              |progress|            |
+|RAMAR             |progress|            |
+|megalithic.co.uk  |done.   |Andy Burnham|
+|sacredsites.com   |done    |Martin Gray |
+|interfaithMary.org|done    |Ella Rozett |
 
 ### Heilige Berge
 |Karte|Status|Quellen|

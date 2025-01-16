@@ -53,7 +53,7 @@
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |(m)UVG-Grids      |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
-|Allison-line (*)  |![50%](https://progress-bar.xyz/50)  |Jim Allsion    |
+|Allison-line (*)  |![50%](https://progress-bar.xyz/50)  |Jim Allison    |
 |Pole-Grids        |![100%](https://progress-bar.xyz/100)|Mario Buildreps|
 |Atomic-Grid       |![0%](https://progress-bar.xyz/0)    |Bruce Cathie   |
 |Dragon-Grid       |![0%](https://progress-bar.xyz/0)    |Rory Duff      |

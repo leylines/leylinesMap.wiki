@@ -10,8 +10,20 @@
 |sacredsites.com|done|Martin Gray|
 |interfaithMary|done|Ella Rozett|
 
-* heilige Berge
-* heilige Seen
+### heilige Berge
+|Karte|Status|Quellen|
+|-----|------|-------|
+|POIs |progress||
+|RAMAR|progress||
+|sacredsites.com|done|Martin Gray|
+
+### heilige Seen
+|Karte|Status|Quellen|
+|-----|------|-------|
+|POIs |progress||
+|RAMAR|progress||
+|sacredsites.com|done|Martin Gray|
+
 
 ### Menschlich
 

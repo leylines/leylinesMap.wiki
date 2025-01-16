@@ -7,7 +7,7 @@
 |------------------|--------|-----------|
 |POIs              |progress|           |
 |RAMAR             |progress|           |
-|sacredsites.com.  |done    |Martin Gray|
+|sacredsites.com   |done    |Martin Gray|
 |interfaithMary.org|done    |Ella Rozett|
 
 ### Heilige Berge

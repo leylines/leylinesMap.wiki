@@ -98,6 +98,7 @@
 * LIDAR
 * Magnetism
 * Gravity
+* Electrical conductivity
 * Messungen mit Längstwellen
 * Wünschelrute
 * Remote Viewing

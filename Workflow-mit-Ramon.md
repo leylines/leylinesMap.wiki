@@ -7,7 +7,7 @@
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |               |
-|Sites&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp |                                     |               |
+|Sites                        |                                     |               |
 |RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |

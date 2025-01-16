@@ -42,19 +42,23 @@
 
 ## Leylines
 
+### Art
+
+* Verbindungen alter Ruinen und Stätten
+* alte Strassen
+
 ### Global
 
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |(m)UVG-Grids      |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
-|Pole-Grids        |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
+|Pole-Grids        |![100%](https://progress-bar.xyz/100)|Mario Buildreps|
 |Atomic-Grid       |![0%](https://progress-bar.xyz/0).   |Bruce Caty     |
 |Dragon-Grid       |![0%](https://progress-bar.xyz/0).   |Rory Duff      |
 
 
 
-* Alte Ruinen und Stätten
-* alte Strassen und Verbindungen
+
 
 # Qualifizierung
 

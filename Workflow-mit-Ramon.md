@@ -89,6 +89,8 @@
 ## neue Quellen
 
 * LIDAR
+* Magnetism
+* Gravity
 * Messungen mit Längstwellen 
 * Remote Viewing
 * Channeling

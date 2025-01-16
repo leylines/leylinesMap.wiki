@@ -8,7 +8,7 @@
 |POIs |progress||
 |RAMAR|progress||
 |sacredsites.com|done|Martin Gray|
-|interfaithMary|done|Ella Rozett|
+|interfaithMary.org|done|Ella Rozett|
 
 ### heilige Berge
 |Karte|Status|Quellen|
@@ -24,28 +24,43 @@
 |RAMAR|progress||
 |sacredsites.com|done|Martin Gray|
 
+## Künstlich
 
-### Menschlich
+|Karte|Status|Quellen|
+|-----|------|-------|
+|POIs |progress||
+|RAMAR|progress||
+|megalithic.co.uk|done|Andy Burnham|
+|sacredsites.com|done|Martin Gray|
 
 * Alte Ruinen und Stätten (Giza, Angkor Wat etc.)
 * alte Strassen und Verbindungen
 
-## Qualifizierung
+# Qualifizierung
 
 * Qualität der Punkte
 * Qualität der Linien
 * Richtung der Linien
 
-## Quellen
+# Quellen
+
+## alte Quellen
 
 * Alte Mythen und Legenden
 * Mündliche/schriftliche Überlieferung der Ureinwohner
-* (Alte) Karten
-* (Alte) Bücher
+* Tempelritter / Freimaurer / Illuminaten / Rosenkreuzer
+* Karten
+* Bücher
 * Namen
-* Neue Forschungen
-* Messungen
 
-## Erkenntnisse
+## neue Quellen
 
-* von klein zu gross statt von gross zu klein 
+* LIDAR
+* Messungen mit Längstwellen 
+* Remote Viewing
+* Channeling
+
+## toDo / Erkenntnisse
+
+* von klein zu gross statt von gross zu klein
+* 17.5

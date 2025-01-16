@@ -46,7 +46,10 @@
 
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
-|Leylines > Global |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
+|(m)UVG-Grids      |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
+|Pole-Grids        |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
+|Atomic-Grid       |![0%](https://progress-bar.xyz/0).   |Bruce Caty     |
+|Dragon-Grid       |![0%](https://progress-bar.xyz/0).   |Rory Duff      |
 
 
 

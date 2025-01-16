@@ -83,7 +83,7 @@
 | Karte            | Status                              | Quellen        |
 |------------------|-------------------------------------|----------------|
 |GB                |![80%](https://progress-bar.xyz/80)  |leyhunters.co.uk|
-|Cornwall          |![80%](https://progress-bar.xyz/80)  |Paldon Jenkins  |
+|West Penwidth     |![80%](https://progress-bar.xyz/80)  |Paldon Jenkins  |
 |Möller            |![80%](https://progress-bar.xyz/80)  |Jens M. Möller  |
 
 ### Lokal

@@ -98,7 +98,8 @@
 * LIDAR
 * Magnetism
 * Gravity
-* Messungen mit Längstwellen 
+* Messungen mit Längstwellen
+* Wünschelrute
 * Remote Viewing
 * Channeling
 

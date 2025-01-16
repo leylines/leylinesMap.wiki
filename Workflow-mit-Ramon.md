@@ -3,27 +3,27 @@
 ## Natürlich
 
 ### Heilige Plätze / Kultplätze / Pilgerorte
-| Karte            | Status | Quellen    |
-|------------------|--------|------------|
-|POIs              |progress|            |
-|RAMAR             |progress|            |
-|megalithic.co.uk  |done    |Andy Burnham|
-|sacredsites.com   |done    |Martin Gray |
-|interfaithMary.org|done    |Ella Rozett |
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50   |               |
+|megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
+|sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
+|interfaithMary.org|![100%](https://progress-bar.xyz/100)|Ella Rozett    |
 
 ### Heilige Berge
-|Karte|Status|Quellen|
-|-----|------|-------|
-|POIs |progress||
-|RAMAR|progress||
-|sacredsites.com|done|Martin Gray|
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50   |               |
+|sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
 ### Heilige Seen
-|Karte|Status|Quellen|
-|-----|------|-------|
-|POIs |progress||
-|RAMAR|progress||
-|sacredsites.com|done|Martin Gray|
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+|POIs              |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50   |               |
+|sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
 ## Künstlich
 

@@ -44,6 +44,7 @@
 
 ### Art
 
+* Geometrisch
 * Verbindungen alter Ruinen und Stätten
 * alte Strassen
 

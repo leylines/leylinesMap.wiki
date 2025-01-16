@@ -1,13 +1,3 @@
-<style>
-table:nth-of-type(1) {
-    display:table;
-    width:100%;
-}
-table:nth-of-type(1) th:nth-of-type(2) {
-    width:10%;
-}
-</style>
-
 # Plätze und Linien
 
 ## Natürlich
@@ -20,14 +10,14 @@ table:nth-of-type(1) th:nth-of-type(2) {
 |sacredsites.com|done|Martin Gray|
 |interfaithMary.org|done|Ella Rozett|
 
-### heilige Berge
+### Heilige Berge
 |Karte|Status|Quellen|
 |-----|------|-------|
 |POIs |progress||
 |RAMAR|progress||
 |sacredsites.com|done|Martin Gray|
 
-### heilige Seen
+### Heilige Seen
 |Karte|Status|Quellen|
 |-----|------|-------|
 |POIs |progress||
@@ -43,7 +33,7 @@ table:nth-of-type(1) th:nth-of-type(2) {
 |megalithic.co.uk|done|Andy Burnham|
 |sacredsites.com|done|Martin Gray|
 
-* Alte Ruinen und Stätten (Giza, Angkor Wat etc.)
+* Alte Ruinen und Stätten
 * alte Strassen und Verbindungen
 
 # Qualifizierung

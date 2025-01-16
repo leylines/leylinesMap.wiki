@@ -3,7 +3,7 @@
 ## Natürlich
 
 ### Heilige Plätze / Kultplätze / Pilgerorte
-|Karte|Status|Quellen|
+|<div style="width:150px" />Karte|<div style="width:150px" />Status|<div style="width:150px" />Quellen|
 |-----|------|-------|
 |POIs |progress||
 |RAMAR|progress||

@@ -8,7 +8,7 @@
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
-|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |ramar.space    |
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 |interfaithMary.org|![100%](https://progress-bar.xyz/100)|Ella Rozett    |
@@ -18,7 +18,7 @@
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
-|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |ramar.space    |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
 ### Heilige Seen
@@ -27,7 +27,7 @@
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
-|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |ramar.space    |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
 ## Künstlich
@@ -36,7 +36,7 @@
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 |Sites             |                                     |               |
-|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |ramar.space    |
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
@@ -47,7 +47,7 @@
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
-|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |ramar.space    |
 |mufon             |![0%](https://progress-bar.xyz/0)    |               |
 
 ### Missing 411

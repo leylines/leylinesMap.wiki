@@ -40,6 +40,22 @@
 |megalithic.co.uk  |![100%](https://progress-bar.xyz/100)|Andy Burnham   |
 |sacredsites.com   |![100%](https://progress-bar.xyz/100)|Martin Gray    |
 
+## Hotspots
+
+### Ufos
+
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+|POIs              |![50%](https://progress-bar.xyz/50)  |leylines.net   |
+|RAMAR             |![50%](https://progress-bar.xyz/50)  |               |
+|mufon             |![0%](https://progress-bar.xyz/0)    |               |
+
+### Missing 411
+
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+| Clustermap       |![0%](https://progress-bar.xyz/0)    |David Paulides |
+
 ## Leylines
 
 ### Art

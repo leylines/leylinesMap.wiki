@@ -57,7 +57,7 @@
 |Pole-Grids        |![100%](https://progress-bar.xyz/100)|Mario Buildreps|
 |Atomic-Grid       |![0%](https://progress-bar.xyz/0)    |Bruce Cathie   |
 |Dragon-Grid       |![0%](https://progress-bar.xyz/0)    |Rory Duff      |
-|www.geolines.ru.  |![10%](https://progress-bar.xyz/10)  |               |
+|www.geolines.ru   |![10%](https://progress-bar.xyz/10)  |               |
 |Great Circles     |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 
 (*) Heavens-Mirror in the (m)UVG-Grid Section

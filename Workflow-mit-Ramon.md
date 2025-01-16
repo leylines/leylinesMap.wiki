@@ -95,7 +95,7 @@
 
 ## neue Quellen
 
-* LIDAR
+* LIDAR / 3D-Vermessung / Dronen
 * Magnetism
 * Gravity
 * Electrical conductivity

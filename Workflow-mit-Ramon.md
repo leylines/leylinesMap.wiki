@@ -52,12 +52,20 @@
 | Karte            | Status                              | Quellen       |
 |------------------|-------------------------------------|---------------|
 |(m)UVG-Grids      |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
+|Allison-line (*)  |![50%](https://progress-bar.xyz/50)  |Jim Allsion    |
 |Pole-Grids        |![100%](https://progress-bar.xyz/100)|Mario Buildreps|
-|Atomic-Grid       |![0%](https://progress-bar.xyz/0).   |Bruce Caty     |
-|Dragon-Grid       |![0%](https://progress-bar.xyz/0).   |Rory Duff      |
+|Atomic-Grid       |![0%](https://progress-bar.xyz/0)    |Bruce Cathie   |
+|Dragon-Grid       |![0%](https://progress-bar.xyz/0)    |Rory Duff      |
 
+(*) Heavens-Mirror in the (m)UVG-Grid Section
 
+### Regional
 
+| Karte            | Status                              | Quellen        |
+|------------------|-------------------------------------|----------------|
+|GB                |![80%](https://progress-bar.xyz/80   |leyhunters.co.uk|
+|Cornwall          |![80%](https://progress-bar.xyz/80   |Paldon Jenkins  |
+|Möller            |![80%](https://progress-bar.xyz/80   |Jens M. Möller  |
 
 
 # Qualifizierung

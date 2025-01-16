@@ -70,6 +70,11 @@
 |Cornwall          |![80%](https://progress-bar.xyz/80)  |Paldon Jenkins  |
 |Möller            |![80%](https://progress-bar.xyz/80)  |Jens M. Möller  |
 
+### Lokal
+
+| Karte            | Status                              | Quellen        |
+|------------------|-------------------------------------|----------------|
+|Nazca-Lines       |![0%](https://progress-bar.xyz/0)    |                |
 
 # Qualifizierung
 

@@ -44,8 +44,9 @@
 
 ### Global
 
-
-
+| Karte            | Status                              | Quellen       |
+|------------------|-------------------------------------|---------------|
+|Leylines > Global |![100%](https://progress-bar.xyz/100)|Bethe Hagens   |
 
 
 

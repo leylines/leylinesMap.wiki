@@ -73,6 +73,7 @@
 |Pole-Grids        |![100%](https://progress-bar.xyz/100)|Mario Buildreps|
 |Atomic-Grid       |![0%](https://progress-bar.xyz/0)    |Bruce Cathie   |
 |Dragon-Grid       |![0%](https://progress-bar.xyz/0)    |Rory Duff      |
+|Kailash-Grid      |![80%](https://progress-bar.xyz/50)  |Rory Duff      |
 |www.geolines.ru   |![10%](https://progress-bar.xyz/10)  |               |
 |Great Circles     |![50%](https://progress-bar.xyz/50)  |leylines.net   |
 
@@ -123,4 +124,4 @@
 ## toDo / Erkenntnisse
 
 * von klein zu gross statt von gross zu klein
-* 17.5
+* 18.5

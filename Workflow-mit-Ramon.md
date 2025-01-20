@@ -124,16 +124,17 @@
 ## toDo / Erkenntnisse
 
 * von klein zu gross statt von gross zu klein
-* 18.5
+
+### 18.5
 
 |1|2|3|4|5|6|7|
 |-|-|-|-|-|-|-|
 |0.925|1.85|3.7|7.4|14.8|29.6|59.2|
 |9.25|18.5|37|74|148|296|592|
 
-Erdumfang: 40000km
-Winkelminute: 40000km / 21600 (360x60) = 1852,0m
-Seemeile: 1852,0m
+* Erdumfang: 40000km
+* Winkelminute: 40000km / 21600 (360x60) = 1852,0m
+* Seemeile: 1852,0m
 
 
 

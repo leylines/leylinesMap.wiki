@@ -30,7 +30,8 @@ gdal_merge.py -o erdmannli_ortho.tif swissimage-dop10_2021_266*.tif
 gdalwarp -te 8.314 47.347 8.315 47.348 swissimage_4326.tif swissimage_cut.tif
 ```
 
-XYZ to tiff
+## XYZ to tiff
+
 ```bash
 # Remove leading spaces
 sed 's/^ *//' 003881_XYZ_2018_M151_EM122_Azores_V1.xyz > 003881_XYZ_2018_M151_EM122_Azores_V1_converted.xyz

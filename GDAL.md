@@ -2,9 +2,9 @@
 
 ## Batch convert coordinates
 
-`bash
+```bash
 cat swiss.csv | gdaltransform -s_srs EPSG:2056 -t_srs EPSG:4326 -output_xy &> swiss.dat
-`
+```
 
 ## Change CRS
 

@@ -35,5 +35,5 @@ XYZ to tiff
 # Remove leading spaces
 sed 's/^ *//' 003881_XYZ_2018_M151_EM122_Azores_V1.xyz > 003881_XYZ_2018_M151_EM122_Azores_V1_converted.xyz
 # multiple spaces to comma
-sed 's/ \+/,/g' 003881_XYZ_2018_M151_EM122_Azores_V1_converted.xyz > 003881_XYZ_2018_M151_EM122_Azores_V1_converted2.xyz
+sed 's/\ +/,/g' 003881_XYZ_2018_M151_EM122_Azores_V1_converted.xyz > 003881_XYZ_2018_M151_EM122_Azores_V1_converted2.xyz
 ```

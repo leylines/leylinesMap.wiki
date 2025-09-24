@@ -66,6 +66,12 @@ CREATE INDEX sidx_lines_geom ON leylines.lines USING gist (geom);
 GRANT SELECT ON TABLE leylines.lines TO PUBLIC;
 ```
 
+# Upate all rows of column
+
+```
+UPDATE environment.hydrothermal_vents set data_owner = 'https://doi.pangaea.de/10.1594/PANGAEA.917894' where true;
+```
+
 # Create new countries table
 
 Source: https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/

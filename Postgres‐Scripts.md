@@ -1,3 +1,63 @@
+# Create Sirte-Table
+```sql
+-- Table: environment.volcanos
+
+DROP TABLE IF EXISTS environment.hydrothermal_vents;
+
+CREATE TABLE IF NOT EXISTS environment.hydrothermal_vents
+(
+    id SERIAL PRIMARY KEY,
+    name text COLLATE pg_catalog."default",
+    description text COLLATE pg_catalog."default",
+    data_owner text COLLATE pg_catalog."default",
+    x_coord double precision,
+    y_coord double precision,
+    z_coord double precision,
+    geom geometry(PointZ,4326),
+    country text COLLATE pg_catalog."default"
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS environment.hydrothermal_vents
+    OWNER to postgres;
+
+REVOKE ALL ON TABLE environment.hydrothermal_vents FROM PUBLIC;
+
+GRANT SELECT ON TABLE environment.hydrothermal_vents TO PUBLIC;
+
+GRANT ALL ON TABLE environment.hydrothermal_vents TO postgres;
+-- Index: volcanos_gix
+
+-- DROP INDEX IF EXISTS environment.volcanos_gix;
+
+CREATE INDEX IF NOT EXISTS hydrothermal_vents_gix
+    ON environment.hydrothermal_vents USING gist
+    (geom)
+    WITH (fillfactor=90, buffering=auto)
+    TABLESPACE pg_default;
+
+-- Trigger: 10_trigger_point_geom_update
+
+-- DROP TRIGGER IF EXISTS "10_trigger_point_geom_update" ON environment.volcanos;
+
+CREATE OR REPLACE TRIGGER "10_trigger_point_geom_update"
+    BEFORE INSERT OR UPDATE 
+    ON environment.hydrothermal_vents
+    FOR EACH ROW
+    EXECUTE FUNCTION public.point_geom_update();
+
+-- Trigger: 20_trigger_point_geom_get_country
+
+-- DROP TRIGGER IF EXISTS "20_trigger_point_geom_get_country" ON environment.volcanos;
+
+CREATE OR REPLACE TRIGGER "20_trigger_point_geom_get_country"
+    BEFORE INSERT OR UPDATE 
+    ON environment.hydrothermal_vents
+    FOR EACH ROW
+    EXECUTE FUNCTION public.point_geom_get_country();
+```
+
 # Create Lines-Table
 
 ```sql
@@ -68,7 +128,7 @@ GRANT SELECT ON TABLE leylines.lines TO PUBLIC;
 
 # Upate all rows of column
 
-```
+```sql
 UPDATE environment.hydrothermal_vents set data_owner = 'https://doi.pangaea.de/10.1594/PANGAEA.917894' where true;
 ```
 

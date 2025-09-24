@@ -20,8 +20,12 @@ gdal_retile.py -v -r bilinear -levels 4 -ps 2048 2048 -co "TILED=YES" -co "COMPR
 
 ## Merge
 
-`gdal_merge.py -o erdmannli_ortho.tif swissimage-dop10_2021_266*.tif`
+```bash
+gdal_merge.py -o erdmannli_ortho.tif swissimage-dop10_2021_266*.tif
+```
 
 ## Clip
 
-`gdalwarp -te 8.314 47.347 8.315 47.348 swissimage_4326.tif swissimage_cut.tif`
+```bash
+gdalwarp -te 8.314 47.347 8.315 47.348 swissimage_4326.tif swissimage_cut.tif
+```

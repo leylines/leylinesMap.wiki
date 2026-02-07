@@ -1,3 +1,4 @@
+```
 [out:json][timeout:100];
 // fetch area “Zurich” to search in
 {{geocodeArea:switzerland}}->.searchArea;
@@ -12,3 +13,4 @@
 out body;
 >;
 out skel qt;
+```
